@@ -1,0 +1,18 @@
+# Python virtual environments & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Matplotlib font cache
+.mplconfig/
+
+# Office temporary lock files & backup copies
+~$*.pptx
+~$*.docx
+~$*.xlsx
+论文分享_Leonhardt2015与Vrhel2022 - 副本.pptx
+
+# OS metadata
+.DS_Store
+Thumbs.db
